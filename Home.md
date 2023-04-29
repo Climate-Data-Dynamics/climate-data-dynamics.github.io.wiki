@@ -1,0 +1,52 @@
+Welcome to the climate-data-dynamics-lab-website wiki!
+
+This repository contains the code for the [Climate Data and Dynamics lab website](https://climate-data-dynamics.github.io/climate-data-dynamics-lab-website/). If you find any useful information about about editing the lab website please add to this wiki!
+
+# Editing the website
+
+The two main file types that need editing are markdown and yaml files. Below is some information to help but you can also just look at files that are already in the folders and use those as a template.
+
+## Personal sections
+
+Each member of the lab should create a markdown file in the `_members` folder that is the team members name (e.g. `john-doe.md`). This markdown file contains a header where you need to put your name, a photo (if you like), your role and set links to other things (like your GitHub account google scholar). A standard one might look like
+
+```markdown
+---
+name: John Doe
+image: images/john-headshot.jpeg
+role: 
+links:
+  home-page: #link to home page
+  email:
+  github: #GitHub username
+  orcid:
+  google-scholar:
+---
+
+```
+
+**Note:** The photo file should be `.jpeg` and placed in in the `images` folder.
+
+Then, in the text of the markdown file, you can write information about yourself. The website template then builds everything into a nice page on the website!
+
+## Blog posts
+
+Only if you want to! These are again markdown files that have a header where you add your name as the author, title and use add tags to group posts and make searching easier.
+
+```markdown
+---
+title: Example post 1
+author: john doe
+tags: tag1, tag2
+---
+```
+
+## Projects
+
+Editing the text at the top of the projects page is done in `projects/index.md`.
+
+To create a project on the [Projects page](https://climate-data-dynamics.github.io/climate-data-dynamics-lab-website/projects/) in the website an entry in the `_data/projects.yaml`. Adding the `group: featured` field in the project entry is what allows it to be featured on the projects page.
+
+## Home page
+
+The home page is the `index.md` file located in the root of the repository. To edit the homepage edit this file.
