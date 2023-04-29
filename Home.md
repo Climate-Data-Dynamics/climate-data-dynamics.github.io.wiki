@@ -54,3 +54,7 @@ The home page is the `index.md` file located in the root of the repository. To e
 ## Research
 
 The publications are all handled by a GitHub action which periodically generates a pull request to update the list of publications based on an ORCID profile (I think google scholar may also be used). The `citations.yaml` file is automatically generated from the chosen orcid profile and does not need to edited (unless maybe a figure needs to be added to the entry).
+
+# Updating the website template
+
+This template is maintained so there will at times be a need/want/reason to update the template. To do so follow instructions from the [template documentation](https://greene-lab.gitbook.io/lab-website-template-docs/advanced/update-your-template). There is a little bit of manual work to be done when updating the website to make sure that it does not overwrite what has already been done.
