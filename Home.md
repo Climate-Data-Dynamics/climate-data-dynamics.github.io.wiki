@@ -50,3 +50,7 @@ To create a project on the [Projects page](https://climate-data-dynamics.github.
 ## Home page
 
 The home page is the `index.md` file located in the root of the repository. To edit the homepage edit this file.
+
+## Research
+
+The publications are all handled by a GitHub action which periodically generates a pull request to update the list of publications based on an ORCID profile (I think google scholar may also be used). The `citations.yaml` file is automatically generated from the chosen orcid profile and does not need to edited (unless maybe a figure needs to be added to the entry).
