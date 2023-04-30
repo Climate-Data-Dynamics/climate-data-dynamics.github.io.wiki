@@ -1,6 +1,6 @@
 Welcome to the climate-data-dynamics-lab-website wiki!
 
-This repository contains the code for the [Climate Data and Dynamics lab website](https://climate-data-dynamics.github.io/climate-data-dynamics-lab-website/). If you find any useful information about about editing the lab website please add to this wiki!
+This repository contains the code for the [Climate Data and Dynamics lab website](https://climate-data-dynamics.github.io/climate-data-dynamics-lab-website/). This wiki aims to be a bare bones explanation for editing and maintaining the website, see the [template documentation](https://greene-lab.gitbook.io/lab-website-template-docs/introduction/overview) for more in depth information. If you find any useful information about about editing the lab website please add to this wiki!
 
 # Editing the website
 
