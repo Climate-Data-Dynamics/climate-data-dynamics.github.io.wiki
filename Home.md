@@ -55,6 +55,15 @@ The home page is the `index.md` file located in the root of the repository. To e
 
 The publications are all handled by a GitHub action which periodically generates a pull request to update the list of publications based on an ORCID profile (I think google scholar may also be used). The `citations.yaml` file is automatically generated from the chosen orcid profile and does not need to edited (unless maybe a figure needs to be added to the entry).
 
+Thumbnail images are not always added but you can add them separately. One option is to save the image in google drive and then [make the file able to embedded in HTML](https://dev.to/temmietope/embedding-a-google-drive-image-in-html-3mm9). Then in the `sources.yaml` file add the image to the id that is generated in `citations.yaml`
+
+```yaml
+- id: # check `citations.yaml` for the id of the publication you want to add the thumbnail to
+  image: https://drive.google.com/uc?export=view&id=[image_id] # link in this format where [image_id] is from the shared file
+```
+
+Once this is done there is no need to further update anything, the template then takes care of everything each time the citations are updated.
+
 # Updating the website template
 
 This template is maintained so there will at times be a need/want/reason to update the template. To do so follow instructions from the [template documentation](https://greene-lab.gitbook.io/lab-website-template-docs/advanced/update-your-template). There is a little bit of manual work to be done when updating the website to make sure that it does not overwrite what has already been done.
