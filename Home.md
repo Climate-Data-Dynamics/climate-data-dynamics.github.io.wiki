@@ -13,6 +13,9 @@ Each member of the lab should create a markdown file in the `_members` folder th
 ```markdown
 ---
 name: John Doe
+aliases: # Necessary to be able to find your papers using the link in your profile
+  - J. Doe
+  - J. M. Doe
 image: images/john-headshot.jpeg
 role: 
 links:
@@ -28,6 +31,8 @@ links:
 **Note:** The photo file should be `.jpeg` and placed in in the `images` folder.
 
 Then, in the text of the markdown file, you can write information about yourself. The website template then builds everything into a nice page on the website!
+
+**ANOTHER NOTE: for the "search for John Doe's papers on the research page" to correctly find you, you need to add aliases that you use when you author paper.**
 
 ## Blog posts
 
