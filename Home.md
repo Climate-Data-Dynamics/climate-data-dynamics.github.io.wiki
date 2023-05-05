@@ -34,18 +34,6 @@ Then, in the text of the markdown file, you can write information about yourself
 
 **ANOTHER NOTE: for the "search for John Doe's papers on the research page" to correctly find you, you need to add aliases that you use when you author paper.**
 
-## Blog posts
-
-Only if you want to! These are again markdown files that have a header where you add your name as the author, title and use add tags to group posts and make searching easier.
-
-```markdown
----
-title: Example post 1
-author: john doe
-tags: tag1, tag2
----
-```
-
 ## Projects
 
 Editing the text at the top of the projects page is done in `projects/index.md`.
