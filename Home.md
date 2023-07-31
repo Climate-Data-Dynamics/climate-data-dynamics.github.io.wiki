@@ -57,6 +57,19 @@ Thumbnail images are not always added but you can add them separately. One optio
 
 Once this is done there is no need to further update anything, the template then takes care of everything each time the citations are updated.
 
+## Citations not appearing
+
+We have had an extra condition to the `cite.py` to remove any entries that are not from journal publications. This is done by comparing the `citation["publisher"]` field to a list of journals.
+
+ ```python
+        # remove entries that are not from journal publications
+        if citation["publisher"] in journals:
+            # add new citation to list
+            citations.append(citation)
+```
+
+This means that if the journal you published in is not in the `journals` variable you will need to add it. To add the journal to the `journals` variable open a pull request, add your journal to the list of `journals` then commit. This will build a preview of the website in the PR which you can check to see if your citation has appeared.
+
 # Updating the website template
 
 This template is maintained so there will at times be a need/want/reason to update the template. To do so follow instructions from the [template documentation](https://greene-lab.gitbook.io/lab-website-template-docs/advanced/update-your-template). There is a little bit of manual work to be done when updating the website to make sure that it does not overwrite what has already been done.
