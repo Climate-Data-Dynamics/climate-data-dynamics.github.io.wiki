@@ -4,7 +4,7 @@ This repository contains the code for the [Climate Data and Dynamics lab website
 
 # Editing the website
 
-The two main file types that need editing are markdown and yaml files. Below is some information to help but you can also just look at files that are already in the folders and use those as a template.
+The two main file types that need editing are markdown and yaml files. Below is some information to help but you can also just look at files that are already in the folders and use those as a template. The lab website [testbed](https://greenelab.github.io/lab-website-template/testbed) also has information about editing plus various ways in which things can be displayed.
 
 ## Personal sections
 
