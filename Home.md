@@ -52,7 +52,7 @@ Thumbnail images are not always added but you can add them separately. One optio
 
 ```yaml
 - id: # check `citations.yaml` for the id of the publication you want to add the thumbnail to
-  image: https://drive.google.com/uc?export=view&id=[image_id] # link in this format where [image_id] is from the shared file
+  image: # url to image
 ```
 
 Once this is done there is no need to further update anything, the template then takes care of everything each time the citations are updated.
