@@ -68,7 +68,9 @@ We have had an extra condition to the `cite.py` to remove any entries that are n
             citations.append(citation)
 ```
 
-This means that if the journal you published in is not in the `journals` variable you will need to add it. To add the journal to the `journals` variable open a pull request, add your journal to the list of `journals` then commit. This will build a preview of the website in the PR which you can check to see if your citation has appeared. To return to the default behaviour (including all citations from orcid sources) remove the lines added
+This means that if the journal you published in is not in the `journals` variable you will need to add it. To add the journal to the `journals` variable open a pull request, add your journal to the list of [`journals`](https://github.com/Climate-Data-Dynamics/climate-data-dynamics.github.io/blob/17f337a24dc85e74a1c4a7f6a9ed8b8f9f1663d2/_cite/cite.py#L110), then commit. This will build a preview of the website in the PR which you can check to see if your citation has appeared. 
+
+To return to the default behaviour (including all citations e.g. conference presenatations, datasets, etc. from orcid sources ) remove the [lines that filter according to the journal field](https://github.com/Climate-Data-Dynamics/climate-data-dynamics.github.io/blob/17f337a24dc85e74a1c4a7f6a9ed8b8f9f1663d2/_cite/cite.py#L163-L165),
 
 ```python
         # remove entries that are not from journal publications
