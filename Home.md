@@ -46,6 +46,8 @@ The home page is the `index.md` file located in the root of the repository. To e
 
 ## Research
 
+To include your publications on the research page, please add your ORCID id to the [ocrcid.yaml](https://github.com/Climate-Data-Dynamics/climate-data-dynamics.github.io/blob/main/_data/orcid.yaml) script in a pull request.
+
 The publications are all handled by a GitHub action which periodically generates a pull request to update the list of publications based on an ORCID profile (I think google scholar may also be used). The `citations.yaml` file is automatically generated from the chosen orcid profile and does not need to edited (unless maybe a figure needs to be added to the entry).
 
 Thumbnail images are not always added but you can add them separately. One option is to save the image in google drive and then [make the file able to embedded in HTML](https://dev.to/temmietope/embedding-a-google-drive-image-in-html-3mm9). Then in the `sources.yaml` file add the image to the id that is generated in `citations.yaml`
