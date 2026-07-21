@@ -59,6 +59,8 @@ Once this is done there is no need to further update anything, the template then
 
 ## Citations not appearing
 
+**NOTE:** this is only for citations that are *not* retrieved from an ORCID id.
+
 We have had an extra condition to the `cite.py` to remove any entries that are not from journal publications. This is done by comparing the `citation["publisher"]` field to a list of journals.
 
  ```python
